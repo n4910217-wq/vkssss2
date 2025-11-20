@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ExternalLink, MessageCircle } from 'lucide-react';
 import { NAV_LINKS, LINKS } from '../constants';

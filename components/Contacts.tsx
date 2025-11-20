@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import { MapPin, Phone, MessageSquare, Send } from 'lucide-react';
 import { LINKS } from '../constants';

@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# ВНЕШТОРГ КОНСЬЕРЖ СЕРВИС
 
-# Run and deploy your AI Studio app
+Landing page for Vneshtorg Concierge Service.
 
-This contains everything you need to run your app locally.
+## Tech Stack
+- **Framework**: Next.js 14 (App Router)
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Deployment**: Ready for Vercel
 
-View your app in AI Studio: https://ai.studio/apps/drive/1rvfN36LNPPlWp9mORccP9bMvdjXNU5lK
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+## Getting Started
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   # or
+   yarn install
+   ```
+
+2. Run the development server:
+   ```bash
+   npm run dev
+   # or
+   yarn dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Deployment
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
